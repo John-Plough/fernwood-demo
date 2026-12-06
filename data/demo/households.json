@@ -1,0 +1,379 @@
+[
+  {
+    "id": "demo-001",
+    "buildingId": "way/1204950590",
+    "address": "134 E 15th",
+    "exteriorPhoto": {
+      "src": "assets/demo/photos/approved/demo-001-exterior.webp",
+      "alt": "House exterior"
+    },
+    "people": [
+      {
+        "firstName": "John",
+        "email": "john@example.com",
+        "phone": "231-555-0100",
+        "photo": {
+          "src": "assets/demo/photos/approved/demo-001-john.webp",
+          "alt": "John",
+          "thumbnailPosition": "top"
+        },
+        "id": "demo-001-person-01"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Guinness",
+        "photo": {
+          "src": "assets/demo/photos/approved/demo-001-guinness.webp",
+          "alt": "Guinness"
+        },
+        "id": "demo-001-dog-01"
+      }
+    ]
+  },
+  {
+    "id": "demo-002",
+    "buildingId": "way/1204950592",
+    "address": "128 E 15th",
+    "people": [
+      {
+        "firstName": "Ada",
+        "id": "demo-002-person-01"
+      },
+      {
+        "firstName": "Kit",
+        "id": "demo-002-person-02"
+      }
+    ]
+  },
+  {
+    "id": "demo-003",
+    "buildingId": "way/1204950585",
+    "address": "138 E 15th",
+    "people": [
+      {
+        "firstName": "Ellis",
+        "phone": "231-555-0108",
+        "photo": {
+          "src": "assets/demo/photos/demo-003-ellis.webp",
+          "alt": "Ellis"
+        },
+        "id": "demo-003-person-01"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Juniper",
+        "photo": {
+          "src": "assets/demo/photos/demo-003-juniper.webp",
+          "alt": "Juniper"
+        },
+        "id": "demo-003-dog-01"
+      }
+    ]
+  },
+  {
+    "id": "demo-004",
+    "buildingId": "way/1204950602",
+    "address": "139 E 15th",
+    "people": [
+      {
+        "firstName": "Rae",
+        "email": "rae@example.com",
+        "phone": "231-555-0112",
+        "id": "demo-004-person-01"
+      },
+      {
+        "firstName": "Toby",
+        "id": "demo-004-person-02"
+      },
+      {
+        "firstName": "Lena",
+        "id": "demo-004-person-03"
+      }
+    ]
+  },
+  {
+    "id": "demo-005",
+    "buildingId": "way/1204950604",
+    "address": "145 E 15th",
+    "people": [
+      {
+        "firstName": "Nico",
+        "id": "demo-005-person-01"
+      },
+      {
+        "firstName": "Tess",
+        "email": "tess@example.com",
+        "id": "demo-005-person-02"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Fig",
+        "photo": {
+          "src": "assets/demo/photos/demo-005-fig.webp",
+          "alt": "Fig"
+        },
+        "id": "demo-005-dog-01"
+      }
+    ]
+  },
+  {
+    "id": "demo-006",
+    "buildingId": "way/1204950569",
+    "address": "135 E 16th",
+    "people": [
+      {
+        "firstName": "Kit",
+        "photo": {
+          "src": "assets/demo/photos/135-e-16th-kit.webp",
+          "alt": "Kit"
+        },
+        "id": "demo-006-person-01"
+      },
+      {
+        "firstName": "Robin",
+        "phone": "231-555-0117",
+        "photo": {
+          "src": "assets/demo/photos/135-e-16th-robin.webp",
+          "alt": "Robin"
+        },
+        "id": "demo-006-person-02"
+      },
+      {
+        "firstName": "Ivy",
+        "id": "demo-006-person-03"
+      },
+      {
+        "firstName": "Quinn",
+        "id": "demo-006-person-04"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Maple",
+        "photo": {
+          "src": "assets/demo/photos/135-e-16th-maple.webp",
+          "alt": "Maple"
+        },
+        "id": "demo-006-dog-01"
+      },
+      {
+        "name": "Cricket",
+        "id": "demo-006-dog-02"
+      }
+    ],
+    "exteriorPhoto": {
+      "src": "assets/demo/photos/135-e-16th-house.webp",
+      "alt": "House exterior"
+    },
+    "photos": [
+      {
+        "src": "assets/demo/photos/demo-006-yard-candid.webp",
+        "alt": "Household in the yard",
+        "caption": "Kit, Robin and Maple enjoying the backyard."
+      }
+    ]
+  },
+  {
+    "id": "demo-007",
+    "buildingId": "way/1204922524",
+    "address": "118 E 16th",
+    "people": [
+      {
+        "firstName": "Eli",
+        "email": "eli@example.com",
+        "id": "demo-007-person-01"
+      }
+    ],
+    "exteriorPhoto": {
+      "src": "assets/demo/photos/demo-007-exterior.webp",
+      "alt": "House exterior"
+    }
+  },
+  {
+    "id": "demo-008",
+    "buildingId": "way/1204936065",
+    "address": "1305 Union St",
+    "dogs": [
+      {
+        "name": "Fern",
+        "photo": {
+          "src": "assets/demo/photos/demo-008-fern.webp",
+          "alt": "Fern"
+        },
+        "id": "demo-008-dog-01"
+      }
+    ]
+  },
+  {
+    "id": "demo-009",
+    "buildingId": "way/1148608628",
+    "address": "118 E 14th",
+    "people": [
+      {
+        "firstName": "Jo",
+        "id": "demo-009-person-01"
+      },
+      {
+        "firstName": "Ash",
+        "id": "demo-009-person-02"
+      }
+    ]
+  },
+  {
+    "id": "demo-010",
+    "buildingId": "way/1204950625",
+    "address": "1209 Cass St",
+    "people": [
+      {
+        "firstName": "Sana",
+        "email": "sana@example.com",
+        "phone": "231-555-0125",
+        "photo": {
+          "src": "assets/demo/photos/demo-010-sana.webp",
+          "alt": "Sana"
+        },
+        "id": "demo-010-person-01"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Sprout",
+        "photo": {
+          "src": "assets/demo/photos/1209-cass-st-sprout.webp",
+          "alt": "Sprout"
+        },
+        "id": "demo-010-dog-01"
+      }
+    ],
+    "photos": [
+      {
+        "src": "assets/demo/photos/demo-010-sana-sprout-candid.webp",
+        "alt": "Sana and Sprout together",
+        "caption": "Sana and Sprout."
+      }
+    ]
+  },
+  {
+    "id": "demo-011",
+    "buildingId": "way/1204950611",
+    "address": "208 E 15th",
+    "people": [
+      {
+        "firstName": "Bea",
+        "id": "demo-011-person-01"
+      },
+      {
+        "firstName": "Emmett",
+        "phone": "231-555-0130",
+        "id": "demo-011-person-02"
+      },
+      {
+        "firstName": "Ren",
+        "email": "ren@example.com",
+        "id": "demo-011-person-03"
+      }
+    ]
+  },
+  {
+    "id": "demo-012",
+    "buildingId": "way/1204950632",
+    "address": "229 E 15th",
+    "people": [
+      {
+        "firstName": "Lou",
+        "id": "demo-012-person-01"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Nettle",
+        "photo": {
+          "src": "assets/demo/photos/demo-012-nettle.webp",
+          "alt": "Nettle"
+        },
+        "id": "demo-012-dog-01"
+      },
+      {
+        "name": "Maple",
+        "id": "demo-012-dog-02"
+      }
+    ]
+  },
+  {
+    "id": "demo-013",
+    "buildingId": "way/1204914803",
+    "address": "132 Fairway Hills Dr",
+    "people": [
+      {
+        "firstName": "Max",
+        "phone": "231-555-0142",
+        "id": "demo-013-person-01"
+      },
+      {
+        "firstName": "Sam",
+        "email": "sam@example.com",
+        "id": "demo-013-person-02"
+      }
+    ]
+  },
+  {
+    "id": "demo-014",
+    "buildingId": "way/1204930740",
+    "address": "334 W 16th",
+    "people": [
+      {
+        "firstName": "Nell",
+        "photo": {
+          "src": "assets/demo/photos/demo-014-nell.webp",
+          "alt": "Nell"
+        },
+        "id": "demo-014-person-01"
+      },
+      {
+        "firstName": "Owen",
+        "id": "demo-014-person-02"
+      },
+      {
+        "firstName": "June",
+        "phone": "231-555-0150",
+        "id": "demo-014-person-03"
+      }
+    ],
+    "dogs": [
+      {
+        "name": "Clover",
+        "photo": {
+          "src": "assets/demo/photos/demo-014-clover.webp",
+          "alt": "Clover"
+        },
+        "id": "demo-014-dog-01"
+      },
+      {
+        "name": "Otis",
+        "photo": {
+          "src": "assets/demo/photos/demo-014-otis.webp",
+          "alt": "Otis"
+        },
+        "id": "demo-014-dog-02"
+      }
+    ],
+    "exteriorPhoto": {
+      "src": "assets/demo/photos/334-w-16th-house.webp",
+      "alt": "House exterior"
+    }
+  },
+  {
+    "id": "demo-015",
+    "buildingId": "way/1204930763",
+    "address": "401 W 15th",
+    "people": [
+      {
+        "firstName": "Wren",
+        "id": "demo-015-person-01"
+      }
+    ]
+  }
+]

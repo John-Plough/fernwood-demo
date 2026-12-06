@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>The FernMap | Fernwood &amp; Friends</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/households.css">
+  <link rel="stylesheet" href="css/search.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script type="module" src="js/map/map.js"></script>
+</head>
+<body>
+  <header class="map-header">
+    <h1>The FernMap<span id="demo-suffix" hidden> (demo version)</span></h1>
+    <p id="household-hint" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 6h14v10h-5v3H5z" />
+      </svg>
+      Select an outlined house to meet its residents.
+    </p>
+    <div id="household-search" role="search" hidden>
+      <div class="search-field">
+        <svg class="search-magnifier" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.75"/><path d="m15 15 4.5 4.5"/></svg>
+        <input type="text" role="combobox" aria-label="Find a neighbor, dog or address" placeholder="Find a neighbor, dog or address" aria-controls="household-search-results" aria-expanded="false" aria-autocomplete="list" autocomplete="off" spellcheck="false">
+        <button type="button" aria-label="Clear search" hidden>×</button>
+      </div>
+      <div class="search-popup" hidden>
+        <ul id="household-search-results" role="listbox" aria-label="Household search results"></ul>
+        <p role="status" hidden></p>
+      </div>
+    </div>
+  </header>
+  <main class="map-frame">
+    <div id="map" role="region" aria-label="Interactive Fernwood neighborhood map"></div>
+    <div class="map-tools" hidden>
+      <button id="reset-view" type="button">Reset view</button>
+      <button id="toggle-boundary" type="button" aria-expanded="false" aria-controls="fernwood-boundary-overlay">Show boundary</button>
+    </div>
+    <aside id="household-profile" aria-labelledby="household-address" hidden>
+      <button type="button" class="household-close" aria-label="Close household profile">×</button>
+      <div class="household-content">
+        <div class="household-member household-summary">
+          <div class="household-details"><strong id="household-address" class="household-name"></strong></div>
+        </div>
+      </div>
+    </aside>
+    <p id="map-status" role="status">Loading neighborhood map…</p>
+  </main>
+  <dialog id="household-photo-viewer" aria-label="Household photographs">
+    <div class="photo-viewer-bar">
+      <button type="button" class="photo-viewer-previous">Previous</button>
+      <span class="photo-viewer-count" role="status"></span>
+      <button type="button" class="photo-viewer-next">Next</button>
+      <button type="button" class="household-close photo-viewer-close" aria-label="Close photo viewer" autofocus>×</button>
+    </div>
+    <figure class="photo-viewer-figure">
+      <img class="photo-viewer-image" alt="">
+      <figcaption class="photo-viewer-label" hidden></figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>

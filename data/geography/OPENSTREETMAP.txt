@@ -1,0 +1,11 @@
+Neighborhood cartography © OpenStreetMap contributors.
+https://www.openstreetmap.org/copyright
+
+The included neighborhood.geojson is an Overpass export from OpenStreetMap.
+This distribution retains the geometries and removes attributes unused by the
+map, including contact and website tags. The extract is made available under
+the Open Data Commons Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+The schematic Fernwood outline was independently interpreted from neighborhood
+references and OpenStreetMap. The public map contains no county parcel data.

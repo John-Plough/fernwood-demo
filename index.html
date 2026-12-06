@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fernwood &amp; Friends</title>
+  <link rel="stylesheet" href="css/splash.css">
+  <script type="module" src="js/splash.js"></script>
+</head>
+<body>
+  <main class="splash">
+    <h1 class="visually-hidden">Fernwood &amp; Friends</h1>
+    <p class="visually-hidden">A <u>private</u> neighborhood map for getting to know one another.</p>
+    <div class="splash-scene">
+      <picture>
+        <source media="(max-width: 600px) and (orientation: portrait)" srcset="assets/splash/fernwood-splash-portrait.webp" width="941" height="1672">
+        <img src="assets/splash/fernwood-splash.webp" width="1448" height="1086" alt="" fetchpriority="high">
+      </picture>
+      <a class="explore-map" href="map.html?demo=1"><span class="visually-hidden">Explore the Map</span></a>
+    </div>
+    <a id="open-note" class="note-link" href="#note-from-john" aria-haspopup="dialog"><span>A note from John.</span></a>
+  </main>
+
+  <dialog id="note-from-john" aria-labelledby="note-title">
+    <div class="note-toolbar">
+      <button id="close-note" type="button" aria-label="Close note">×</button>
+    </div>
+    <article class="note-content">
+      <h2 id="note-title" tabindex="-1">A note from John</h2>
+      <p>As you know, Guinness and I spend a fair amount of time wandering around the neighborhood. We love meeting people, but I’m not always the best at remembering names. And sometimes just feeling confident about a neighbor’s name can be the difference between passing someone on the sidewalk and striking up a conversation.</p>
+      <p>That got me thinking: wouldn't it be nice to have a little neighborhood map to help me? Just a way to put names to faces, remember who lives where, and perhaps feel a little more comfortable saying hello.</p>
+      <p>Participation would be entirely voluntary. Each household would decide what information it's comfortable sharing (e.g., just a first name, pictures of people or dogs, contact info, etc.). The map would be private and accessible only to participating neighbors, with password-protected access.</p>
+      <p>What you're exploring today is simply a demonstration. With the exception of my own household, the household profiles, names and photographs are fictional examples. All contact information is fictional.</p>
+      <p>Is this something you'd enjoy having in our neighborhood? What appeals to you? What concerns you? Is there anything you'd do differently?</p>
+      <p>Please don't mistake my enthusiasm for the project for an expectation that you'll share that enthusiasm. There are countless ways to build community, and this may or may not be one that resonates with you.</p>
+      <p>No hurt feelings whatsoever if this isn't your cup of tea. I had a lot of fun building it, and if it goes no further, that's perfectly fine. I'm simply curious whether there's enough interest to keep developing it.</p>
+      <p>Above all, I'd like this to be a <em>connector, not a stressor.</em></p>
+      <p>Thanks for taking a look!</p>
+      <p>John (&amp; Guinness)</p>
+    </article>
+  </dialog>
+</body>
+</html>
